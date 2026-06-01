@@ -30,7 +30,7 @@ else:
    print('Ollama nu functioneaza')
 
 
-folder_imagini= Path(r"C:\Users\User\OneDrive\Desktop\proiect lp3")  #folderul unde se gasesc pozele,inspirat/copiat din (1)
+folder_imagini= Path(r"folder_poze")  #folderul unde se gasesc pozele,inspirat/copiat din (1)
 
 i=0 # adaugam incrementare pentru a stii ordinea pozele, folosit mai mult pentru afisare
 
